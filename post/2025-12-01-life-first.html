@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <title>第一次认真搭建自己的网站 - shidagu.online</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 24px;
+      max-width: 760px;
+      margin: auto;
+      background: #fafafa;
+      color: #222;
+      line-height: 1.8;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 4px;
+    }
+
+    .meta {
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 6px;
+      display: block;
+      margin: 16px auto;
+    }
+
+    a {
+      color: #0077ff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      opacity: .7;
+    }
+
+    pre {
+      background: #111;
+      color: #eee;
+      padding: 12px;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-size: 14px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #111;
+        color: #eee;
+      }
+
+      .meta {
+        color: #777;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>第一次认真搭建自己的网站</h1>
+  <div class="meta">
+    分类：生活 · 2025-12-01
+  </div>
+
+  <p>
+    今天正式把 <strong>shidagu.online</strong> 搭起来了。
+    想把这里当成一个安静的小地方，一边记生活，一边记录自己学习编程、做医学影像项目的过程。
+  </p>
+
+  <p>
+    这是首页大概长这样（随便举个示意图）：
+  </p>
+
+  <!-- 示例图片：把路径改成你实际上传的图片 -->
+  <img src="../media/life-2025-12-01-1.jpg" alt="网站截图">
+
+  <h2>我想在这里写些什么？</h2>
+
+  <ul>
+    <li>日常生活：一些心情、碎碎念、旅行照片</li>
+    <li>编程学习路径：从零开始学 Python / 深度学习 / 医学图像处理</li>
+    <li>项目过程：比如皮肤病图像分割、机器人角度测量之类的项目记录</li>
+  </ul>
+
+  <h2>简单记录一下搭建流程</h2>
+
+  <p>目前这个站点是一个非常简单的静态网站：</p>
+
+  <pre><code>index.html     # 主页
+blog.html      # 博客列表
+posts/         # 每篇文章一个 HTML 文件
+media/         # 图片和其他资源</code></pre>
+
+  <p>
+    以后发文章，只需要：
+  </p>
+
+  <ol>
+    <li>复制一份这个 HTML 文件，当作模版</li>
+    <li>修改标题、日期、分类、正文内容</li>
+    <li>把文章放进 <code>posts/</code> 文件夹</li>
+    <li>在 <code>blog.html</code> 里加一行链接</li>
+  </ol>
+
+  <p>
+    慢慢来，不急，能持续写下去，比什么都重要。
+  </p>
+
+  <p><a href="../blog.html">← 返回博客列表</a></p>
+
+</body>
+
+</html>
